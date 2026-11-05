@@ -714,8 +714,8 @@ vim.diagnostic.config({
 vim.opt.pumblend = 10  -- Transparency (0-100, 0=opaque, 100=transparent)
 vim.opt.pumheight = 15 -- Maximum number of items to show (default: 0 = all)
 
--- TypeScript LSP: 'tsgo' (Go-based, faster) or 'ts_ls' (Node-based)
-local ts_lsp = 'tsgo'
+-- TypeScript LSP: 'tsc' (native/Go-based) or 'ts_ls' (Node-based)
+local ts_lsp = 'tsc'
 
 vim.lsp.enable(ts_lsp)
 
