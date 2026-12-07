@@ -25,3 +25,5 @@ macos-option-as-alt = false
 
 # Optional machine-specific overrides 
 config-file = ?config.local
+
+macos-icon = retro
