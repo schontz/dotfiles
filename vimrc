@@ -1227,7 +1227,6 @@ if has('gui') || has('gui_running')
   set background=dark
   colorscheme dracula
 
-  set go+=!
   set lines=50 columns=140
   set wildmenu
   set wildmode=longest,list,full
